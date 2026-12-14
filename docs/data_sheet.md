@@ -1,10 +1,11 @@
 Data set name: PMST Khoirentak Kom
 
-Data set developer(s): Susie Kanshouwa, Sandra Auderset, Antonia Pauly
+Data set developer(s): Susie Kanshouwa, Antonia Pauly, Sandra Auderset
 
 Data sheet author(s): Susie Kanshouwa, Sandra Auderset
 
-Others who contributed to this document: K. Grace Kom, Karong Reneikip Kom, Hmunkhunei Serto
+Others who contributed to this document: K. Grace Kom, Karong Reneikip Kom, Hmunkhunei Serto, Serto Hmunjamchung Kom, K. Neinunjang Kom
+
 
 
 # Motivation
@@ -35,32 +36,35 @@ For Khoirentak, it is a version of the community orthography used by speakers.
 
 **How many instances are there in total?**
 
-* Number of inflected forms: 242
-* Number of unique inflected forms: 147
+* Number of inflected forms: 271
+* Number of unique inflected forms: 149
 * Number of unique scenarios (person, number, TAM, polarity combinations): 163
 * Number of inflected forms per paradigm and subparadigm:
 
-|paradigm |variants_tag |overabundance_tag |analysis_tag   |  n|
-|:--------|:------------|:-----------------|:--------------|--:|
-|pron     |unspecified  |                  |               |  7|
-|fut.aff  |dialect_var  |                  |               | 11|
-|fut.aff  |unspecified  |optional_future   |               |  1|
-|fut.aff  |unspecified  |                  |               | 39|
-|fut.neg  |dialect_var  |                  |mult_exponence |  4|
-|fut.neg  |dialect_var  |                  |               | 20|
-|fut.neg  |formal       |                  |mult_exponence | 11|
-|fut.neg  |informal     |                  |fusion         |  9|
-|fut.neg  |informal     |                  |               |  2|
-|fut.neg  |unspecified  |optional_plural   |               |  1|
-|fut.neg  |unspecified  |                  |               | 28|
-|nfut.aff |dialect_var  |                  |               |  9|
-|nfut.aff |unspecified  |optional_plural   |               |  1|
-|nfut.aff |unspecified  |                  |               | 39|
-|nfut.neg |dialect_var  |                  |               | 20|
-|nfut.neg |formal       |                  |               |  1|
-|nfut.neg |informal     |                  |fusion         |  1|
-|nfut.neg |unspecified  |optional_plural   |               |  2|
-|nfut.neg |unspecified  |                  |               | 38|
+|paradigm |variants_tag            |overabundance_tag |analysis_tag   |  n|
+|:--------|:-----------------------|:-----------------|:--------------|--:|
+|pron     |unspecified             |                  |               |  7|
+|fut.aff  |dialect_var             |                  |               |  4|
+|fut.aff  |informal, sociolect_var |                  |fusion         |  2|
+|fut.aff  |sociolect_var           |                  |               |  6|
+|fut.aff  |unspecified             |                  |               | 39|
+|fut.neg  |formal                  |                  |fusion         |  1|
+|fut.neg  |formal                  |                  |mult_exponence | 12|
+|fut.neg  |formal                  |                  |               |  4|
+|fut.neg  |informal                |                  |fusion         | 16|
+|fut.neg  |informal                |                  |               |  1|
+|fut.neg  |informal, sociolect_var |optional_plural   |fusion         |  1|
+|fut.neg  |informal, sociolect_var |optional_plural   |mult_exponence |  1|
+|fut.neg  |informal, sociolect_var |optional_plural   |               | 12|
+|fut.neg  |unspecified             |                  |               | 42|
+|nfut.aff |dialect_var             |                  |               |  4|
+|nfut.aff |informal, sociolect_var |optional_plural   |               |  1|
+|nfut.aff |sociolect_var           |                  |               |  5|
+|nfut.aff |unspecified             |                  |               | 39|
+|nfut.neg |formal                  |                  |               |  2|
+|nfut.neg |informal                |                  |fusion         |  2|
+|nfut.neg |informal, sociolect_var |optional_plural   |               | 13|
+|nfut.neg |unspecified             |                  |               | 57|
 
 
 **Language varieties**
@@ -71,7 +75,7 @@ For Khoirentak, it is a version of the community orthography used by speakers.
 
 **Does the data pertain to specific dialects, geographical locations, genre, etc?**
 
-The data was collected from Khoirentak village. There are six regional varieties in Kom: Mongtung variety, Sinamkom variety, Moirang variety, Mantak variety, Sagang variety, and Tonsen variety. Khoirentak belongs to the Moirang variety.
+The data was collected from Khoirentak village. According to Kom 2009, there are six regional varieties in Kom: Mongtung variety, Sinamkom variety, Moirang variety, Mantak variety, Sagang variety, and Tonsen variety. Khoirentak belongs to the Moirang variety.
 
 **Does the data set contain all possible instances or is it a sample (not necessarily random) of instances from a larger set?**
 
@@ -115,11 +119,11 @@ Design principles and theoretical choices implemented for this data set are expl
 
 **What is the expertise of the contributors with the documented language?**
 
-Susie Kanshouwa: linguist specializing in South-Central Trans-Himalayan languages, currently working on a documentation project of the Kom language and its varieties
+Susie Kanshouwa: linguist specializing in South-Central Trans-Himalayan languages, currently working on a documentation project of Kom language and varieties
 
 K. Grace Kom: native speaker (language consultant cum field assistant)
 
-Karong Reneikip Kom, Hmunkhunei Serto: native speakers (language consultants)
+Karong Reneikip Kom, Hmunkhunei Serto, Serto Hmunjamchung Kom, K. Neinunjang Kom: native speakers (language consultants)
 
 **Who was involved in the data collection process (for example, students, crowdworkers, contractors) and how were they compensated (for example, how much were crowdworkers paid)?**
 
